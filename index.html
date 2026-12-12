@@ -5,34 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sam Ingle | Game Designer</title>
-    <link rel="stylesheet" href="css/style.css">
 
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/home.css">
+
+    <script src="js/theme.js" defer></script>
+    <script src="js/components.js" defer></script>
     <script src="js/projects.js" defer></script>
     <script src="js/main.js" defer></script>
-    <script src="js/console.js" defer></script>
 </head>
-<body data-theme="light">
+<body>
 
-    <header class="console">
-        <div class="console-panel">
-
-            <div class="power-light is-on"></div>
-
-            <button class="power-button" type="button" aria-pressed="true">
-                POWER
-            </button>
-
-            <div class="brand-plate">
-                <h1>SAM INGLE</h1>
-                <p class="brand-role">
-                <span>G</span><span>A</span><span>M</span><span>E</span>
-                <span class="word-gap"></span>
-                <span>D</span><span>E</span><span>S</span><span>I</span><span>G</span><span>N</span><span>E</span><span>R</span>
-                </p>
-            </div>
-
-        </div>
-    </header>
+    <div id="site-header" data-component="components/header.html"></div>
 
     <main class="project-library"></main>
 
