@@ -13,12 +13,113 @@
 
     <script src="../js/theme.js" defer></script>
     <script src="../js/components.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
 </head>
 <body>
 
     <div id="site-header" data-component="../components/header.html"></div>
 
     <main class="project-page">
+
+        <section class="project-layout">
+
+            <section class="intro-panel">
+
+                <div class="project-heading">
+                    <img
+                        class="game-icon"
+                        src="../media/projects/gridbound/icon.webp"
+                        alt="Gridbound game icon"
+                    >
+                    <h1>GRIDBOUND</h1>
+                </div>
+
+                <div class="description-panel">
+
+                    <h2>Build your empire, one tile at a time.</h2>
+
+                    <p>
+                        Gridbound is a strategic tile-placement roguelite
+                        where every placement matters. As a governor tasked
+                        with expanding an empire, you must build efficient
+                        settlements, exploit terrain, and meet increasingly
+                        demanding objectives before your turns run out.
+                    </p>
+
+                    <p class="project-tagline">
+                        PLAN CAREFULLY. BUILD EFFICIENTLY. ADAPT TO THE LAND.
+                    </p>
+
+                </div>
+
+                <div class="game-links">
+
+                    <a
+                        class="diamond-link diamond-link--prototype"
+                        href="https://tossed-salads.itch.io/gridbound-prototype"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>PROTOTYPE</span>
+                    </a>
+
+                    <a
+                        class="diamond-link diamond-link--demo"
+                        href="https://tossed-salads.itch.io/gridbound"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>DEMO</span>
+                    </a>
+
+                    <div class="diamond-link diamond-link--steam">
+                        <span>STEAM</span>
+                        <small>COMING SOON</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="screenshot-gallery" aria-label="Gridbound screenshots">
+
+                <div class="gallery-image">
+                    <img
+                        id="gallery-image"
+                        src="../media/projects/gridbound/screenshots/screenshot-01.webp"
+                        alt="Gridbound gameplay screenshot 1"
+                    >
+                </div>
+
+                <div class="gallery-footer">
+
+                    <div class="gallery-controls">
+
+                        <button
+                            class="gallery-arrow gallery-arrow--previous"
+                            type="button"
+                            aria-label="Previous screenshot"
+                        >
+                            &#10094;
+                        </button>
+
+                        <span id="gallery-counter">01 / 05</span>
+
+                        <button
+                            class="gallery-arrow gallery-arrow--next"
+                            type="button"
+                            aria-label="Next screenshot"
+                        >
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
 
     </main>
 
