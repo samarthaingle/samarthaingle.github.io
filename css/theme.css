@@ -1,40 +1,7 @@
 
-/* LIGHT THEME */
+/* DARK THEME - DEFAULT */
 
 body {
-    --page-bg: #B8B9AD;
-    --page-text: #42443D;
-
-    --console-outer: #B8B9AD;
-    --console-highlight: #D0D0C5;
-    --console-edge: #85877C;
-    --console-border: #66685F;
-
-    --panel-top: #85877D;
-    --panel-bottom: #9C9E93;
-    --panel-border: #77796F;
-
-    --plate-top: #E0DFD2;
-    --plate-bottom: #C8C8BA;
-    --plate-border: #77796E;
-    --plate-text: #35372F;
-    --plate-secondary: #55574F;
-
-    --power-bg: #E0DFD2;
-    --power-text: #42443D;
-
-    --role-bg: #41423B;
-    --role-text: #E5E5D9;
-
-    min-height: 100vh;
-    background: var(--page-bg);
-    color: var(--page-text);
-    transition: background 0.25s, color 0.25s;
-}
-
-/* DARK THEME */
-
-body[data-theme="dark"] {
     --page-bg: #181818;
     --page-text: #E0DFD2;
 
@@ -58,4 +25,8 @@ body[data-theme="dark"] {
 
     --role-bg: #D0D0C5;
     --role-text: #41423B;
+
+    min-height: 100vh;
+    background: var(--page-bg);
+    color: var(--page-text);
 }

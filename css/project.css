@@ -1,405 +1,253 @@
 
-/* GRIDBOUND PAGE */
+/* PROJECT PAGE */
 
 .project-page {
-    --project-dark: #373563;
-
-    width: 100%;
-    padding: 18px 30px;
-    color: var(--page-text);
-}
-
-.project-page *,
-.project-page *::before,
-.project-page *::after {
-    box-sizing: border-box;
-}
-
-/* MAIN LAYOUT */
-
-.project-layout {
     display: grid;
-    grid-template-columns: 44% 1fr;
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     width: 100%;
-    align-items: start;
+    padding: 36px 40px 70px;
+    color: var(--page-text);
 }
 
-/* INTRODUCTION */
+/* LEFT COLUMN */
 
-.intro-panel {
-    display: flex;
-    flex-direction: column;
+.project-information {
     min-width: 0;
-    padding: 0;
+    padding-right: 36px;
 }
 
-/* TITLE AND ICON */
+/* BANNER */
 
-.project-heading {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    min-height: 72px;
-    margin: 0 0 16px;
-    padding-left: 0;
-    color: var(--page-text);
-}
-
-.game-icon {
+.project-banner {
     display: block;
-    width: 64px;
-    height: 64px;
-    object-fit: contain;
+    width: 100%;
+    height: auto;
+    margin-bottom: 28px;
 }
 
-.project-heading h1 {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: clamp(32px, 3.2vw, 48px);
-    font-weight: 1000;
-    letter-spacing: 1px;
-    line-height: 1;
-}
+/* TRAILER */
 
-/* DESCRIPTION */
+.project-trailer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 28px;
+    background: #080808;
 
-.description-panel {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 10px 0 0;
-    background: transparent;
-    color: var(--page-text);
-}
-
-.description-panel h2 {
-    margin: 0;
-    font-size: 21px;
-    font-weight: 500;
-    line-height: 1.3;
-}
-
-.description-panel p {
-    margin: 0;
-    font-size: 17px;
-    line-height: 1.55;
-}
-
-.description-panel .project-tagline {
-    margin-top: 0;
-    padding-top: 0;
-    font-size: 16px;
-    font-weight: 500;
-}
-
-/* GAME LINKS */
-
-.game-links {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    margin-top: 28px;
-    padding: 0;
-    background: transparent;
-}
-
-/* SHARED BUTTON STYLE */
-
-.diamond-link {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 1;
-    min-width: 0;
-    height: 48px;
-    padding: 10px 12px;
-
-    border: 2px solid;
-    border-radius: 5px;
-
-    font-family: Arial, Helvetica, sans-serif;
-    text-decoration: none;
-
-    box-shadow:
-        0 2px 3px rgba(0,0,0,0.25),
-        inset 0 2px 3px rgba(255,255,255,0.5),
-        inset 0 -2px 3px rgba(0,0,0,0.12);
-
-    transition: background 0.25s, color 0.25s, border-color 0.25s;
 }
 
-.diamond-link span {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 17px;
-    font-weight: 1000;
-    letter-spacing: 0.5px;
-    text-align: center;
-    line-height: 1;
-}
-
-/* PROTOTYPE - RED */
-
-.diamond-link--prototype {
-    background: linear-gradient(
-        180deg,
-        #FF7777 0%,
-        #E34242 48%,
-        #BE2929 100%
-    );
-
-    border-color: #FF9999;
-    color: #8C2020;
-}
-
-.diamond-link--prototype span {
-    color: #8C2020;
-    text-shadow:
-        0 1px 1px rgba(255,180,180,0.45),
-        0 -1px 1px rgba(80,0,0,0.35);
-}
-
-/* DEMO - GREEN */
-
-.diamond-link--demo {
-    background: linear-gradient(
-        180deg,
-        #83E68B 0%,
-        #42BE55 48%,
-        #258D39 100%
-    );
-
-    border-color: #A1F3A5;
-    color: #155E27;
-}
-
-.diamond-link--demo span {
-    color: #155E27;
-    text-shadow:
-        0 1px 1px rgba(190,255,190,0.4),
-        0 -1px 1px rgba(0,50,10,0.35);
-}
-
-/* STEAM - BLUE */
-
-.diamond-link--steam {
-    flex-direction: column;
-    gap: 2px;
-    padding: 4px 12px;
-
-    background: linear-gradient(
-        180deg,
-        #83BFFF 0%,
-        #478EDB 48%,
-        #2864A8 100%
-    );
-
-    border-color: #A4D1FF;
-    color: #194B80;
-    cursor: default;
-}
-
-.diamond-link--steam span {
-    color: #194B80;
-    text-shadow:
-        0 1px 1px rgba(190,225,255,0.4),
-        0 -1px 1px rgba(0,35,75,0.35);
-}
-
-.diamond-link--steam small {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 9px;
+.trailer-placeholder {
+    font-family: monospace;
+    font-size: 14px;
     font-weight: 800;
-    letter-spacing: 0.8px;
-    line-height: 1;
-    color: #194B80;
+    letter-spacing: 2px;
+    color: #777;
 }
 
-/* BUTTON PRESSED STATE */
+/* PROJECT DETAILS */
 
-a.diamond-link:active {
-    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.detail-label {
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+.detail-value {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--page-text);
+}
+
+/* RIGHT COLUMN */
+
+.project-gallery-section {
+    min-width: 0;
+    padding-left: 36px;
+    border-left: 1px solid #444;
 }
 
 /* SCREENSHOT GALLERY */
 
-.screenshot-gallery {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 0;
-    background: transparent;
-    color: var(--page-text);
-}
-
-.gallery-image {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.project-gallery {
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: transparent;
-    border: none;
-    box-shadow: none;
+    background: #080808;
 }
 
-.gallery-image img {
+.project-gallery img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
+    opacity: 1;
+    transition: opacity 0.25s ease;
 }
 
-/* GALLERY CONTROLS */
+.project-gallery img.is-fading {
+    opacity: 0;
+}
 
-.gallery-footer {
+/* GALLERY NAVIGATION */
+
+.gallery-navigation {
     display: flex;
     align-items: center;
-    justify-content: center;
-    padding-top: 14px;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 14px;
 }
+
+/* COUNTER */
+
+.gallery-counter {
+    display: flex;
+    align-items: center;
+
+    margin: 0;
+    height: 46px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 4px;
+    color: var(--page-text);
+}
+
+
+/* GALLERY CONTROLS */
 
 .gallery-controls {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 18px;
-    height: 42px;
+    gap: 12px;
 }
 
-/* GALLERY ARROW BUTTONS */
-
-.gallery-arrow {
+.gallery-button {
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 42px;
-    height: 38px;
-    padding: 0;
+    width: 48px;
+    height: 48px;
+    padding: 9px;
 
-    background: linear-gradient(
-        180deg,
-        #85877F 0%,
-        #62645D 50%,
-        #454740 100%
-    );
-
-    border: 2px solid #A5A79D;
-    border-radius: 5px;
-
-    color: #30322D;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 22px;
-    font-weight: 1000;
-    line-height: 1;
-
-    text-shadow:
-        0 1px 1px rgba(255,255,255,0.3),
-        0 -1px 1px rgba(0,0,0,0.3);
-
-    box-shadow:
-        0 2px 3px rgba(0,0,0,0.25),
-        inset 0 2px 3px rgba(255,255,255,0.5),
-        inset 0 -2px 3px rgba(0,0,0,0.12);
+    background: #E0DFD2;
+    border: none;
+    border-radius: 0;
 
     cursor: pointer;
-    transition: background 0.25s, color 0.25s, border-color 0.25s;
+    transition: background 0.15s ease;
 }
 
-.gallery-arrow:active {
-    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+.gallery-button svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: #181818;
 }
 
-/* SCREENSHOT COUNTER */
+.gallery-button:hover {
+    background: #FFFFFF;
+}
 
-#gallery-counter {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 65px;
-    height: 38px;
+/* GALLERY DESCRIPTION */
+
+.gallery-description {
+    max-width: 600px;
+    margin-top: 14px;
 
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    font-weight: 900;
-    line-height: 1;
-    text-align: center;
-    font-variant-numeric: tabular-nums;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #B0B0A7;
 }
 
-/* RESPONSIVE */
+/* MOBILE LANDSCAPE */
 
-@media (max-width: 800px) {
+@media (max-width: 900px) and (orientation: landscape) {
     .project-page {
-        padding: 20px;
+        padding: 28px 24px 50px;
     }
 
-    .project-layout {
-        grid-template-columns: 1fr;
-        gap: 28px;
+    .project-information {
+        padding-right: 24px;
     }
 
-    .intro-panel {
-        min-height: 0;
-    }
-
-    .screenshot-gallery {
-        width: 100%;
+    .project-gallery-section {
+        padding-left: 24px;
     }
 }
 
-@media (max-width: 450px) {
+/* PORTRAIT LAYOUT */
+
+@media (max-width: 900px) and (orientation: portrait) {
     .project-page {
-        padding: 12px;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 28px 24px 50px;
     }
 
-    .project-heading h1 {
-        font-size: 28px;
+    .project-information {
+        padding-right: 0;
+        padding-bottom: 32px;
     }
 
-    .game-icon {
-        width: 50px;
-        height: 50px;
+    .project-gallery-section {
+        padding-top: 32px;
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid #444;
+    }
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 480px) {
+    .project-page {
+        padding: 20px 16px 40px;
     }
 
-    .description-panel {
-        padding-top: 10px;
+    .project-information {
+        padding-bottom: 24px;
     }
 
-    .description-panel h2 {
-        font-size: 17px;
+    .project-gallery-section {
+        padding-top: 24px;
     }
 
-    .description-panel p {
+    .gallery-counter {
+        font-size: 36px;
+    }
+
+    .gallery-button {
+        width: 44px;
+        height: 40px;
+    }
+
+    .gallery-description {
         font-size: 14px;
     }
 
-    .description-panel .project-tagline {
-        font-size: 12px;
-    }
-
-    .game-links {
-        gap: 10px;
-        margin-top: 18px;
-    }
-
-    .diamond-link {
-        height: 42px;
-        padding: 8px 6px;
-    }
-
-    .diamond-link span {
-        font-size: 12px;
-    }
-
-    .diamond-link--steam small {
-        font-size: 7px;
-    }
-
-    .gallery-controls {
-        gap: 12px;
+    .detail-value {
+        font-size: 13px;
     }
 }

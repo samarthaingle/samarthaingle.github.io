@@ -1,12 +1,35 @@
 
 const projectLibrary = document.querySelector(".project-library");
 
+/* CARTRIDGE RANDOMIZATION */
+
+function randomRotation() {
+    return `${(Math.random() * 8 - 4).toFixed(2)}deg`;
+}
+
+function randomYOffset() {
+    return `${(Math.random() * 10 - 5).toFixed(2)}px`;
+}
+
+function randomizeCartridge(cartridge) {
+    cartridge.style.setProperty("--rotation", randomRotation());
+    cartridge.style.setProperty("--y-offset", randomYOffset());
+}
+
+/* CREATE CARTRIDGES */
+
 if (projectLibrary) {
     projects.forEach(project => {
-        const cartridge = document.createElement("a");
+        const cartridge = document.createElement(project.page ? "a" : "div");
 
-        cartridge.className = "cartridge";
-        cartridge.href = project.page;
+        cartridge.className = `cartridge${project.style ? ` cartridge--${project.style}` : ""}`;
+        cartridge.dataset.category = (project.category || "").toLowerCase();
+
+        randomizeCartridge(cartridge);
+
+        if (project.page) {
+            cartridge.href = project.page;
+        }
 
         cartridge.innerHTML = `
             <div class="cartridge-label">
@@ -20,6 +43,70 @@ if (projectLibrary) {
             </div>
         `;
 
+        cartridge.addEventListener("mouseenter", () => {
+            cartridge.classList.add("is-hovered");
+        });
+
+        cartridge.addEventListener("mouseleave", () => {
+            randomizeCartridge(cartridge);
+            cartridge.classList.remove("is-hovered");
+        });
+
         projectLibrary.appendChild(cartridge);
     });
 }
+
+/* PROJECT FILTERING */
+
+const activeFilters = new Set();
+
+function updateProjectFilters() {
+    document.querySelectorAll(".filter-button").forEach(button => {
+        button.setAttribute(
+            "aria-pressed",
+            activeFilters.has(button.dataset.filter)
+        );
+    });
+
+    const resetButton = document.querySelector(".filter-reset");
+
+    if (resetButton) {
+        resetButton.hidden = activeFilters.size === 0;
+    }
+
+    document.querySelectorAll(".cartridge").forEach(cartridge => {
+        const category = cartridge.dataset.category;
+
+        const visible =
+            activeFilters.size === 0 ||
+            activeFilters.has(category);
+
+        cartridge.style.display = visible ? "" : "none";
+    });
+}
+
+/* DELEGATED EVENTS - WORKS WITH DYNAMIC HEADER */
+
+document.addEventListener("click", event => {
+    const filterButton = event.target.closest(".filter-button");
+
+    if (filterButton) {
+        const filter = filterButton.dataset.filter;
+
+        if (activeFilters.has(filter)) {
+            activeFilters.delete(filter);
+        } else {
+            activeFilters.add(filter);
+        }
+
+        updateProjectFilters();
+        return;
+    }
+
+    const resetButton = event.target.closest(".filter-reset");
+
+    if (resetButton) {
+        activeFilters.clear();
+        updateProjectFilters();
+    }
+});

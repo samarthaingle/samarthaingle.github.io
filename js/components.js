@@ -13,8 +13,6 @@ async function loadComponents() {
 
         headerContainer.innerHTML = await response.text();
 
-        updateThemeControls();
-
     } catch (error) {
         console.error("Component loading error:", error);
     }

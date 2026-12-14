@@ -2,25 +2,30 @@
 /* PROJECT LIBRARY */
 
 .project-library {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding: 40px 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 280px));
+    justify-content: center;
+    gap: 56px;
+    width: 100%;
+    padding: 60px 60px 70px;
     color: var(--page-text);
 }
 
-/* GBA CARTRIDGE COLOURS */
+/* GBA CARTRIDGE COLOURS - DEFAULT PURPLE */
 
 .cartridge {
     --cart-light: #7775B6;
     --cart-mid: #55528F;
     --cart-dark: #373563;
     --cart-border: #8986C4;
-    --cart-label: #D6D4EF;
+    --cart-label: #E5E3FF;
 
     position: relative;
+    z-index: 1;
+
     display: block;
-    width: 340px;
+    width: 100%;
+    min-width: 0;
     padding: 12px;
 
     background: linear-gradient(
@@ -39,45 +44,129 @@
         inset 0 2px 3px rgba(255,255,255,0.3),
         inset 0 -3px 5px rgba(0,0,0,0.2);
 
-    transition: transform 0.15s ease;
+    transform: translateY(var(--y-offset, 0px)) rotate(var(--rotation, 0deg));
+
+    transition:
+        transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.35s ease;
 }
 
-.cartridge:hover {
-    transform: translateY(-5px);
+/* HOVER */
+
+.cartridge.is-hovered {
+    z-index: 10;
+
+    transform: translateY(calc(var(--y-offset, 0px) - 10px)) rotate(0deg) scale(1.04);
+
+    box-shadow:
+        7px 13px 0 #080808,
+        0 12px 24px rgba(0,0,0,0.35),
+        inset 0 2px 3px rgba(255,255,255,0.3),
+        inset 0 -3px 5px rgba(0,0,0,0.2);
+
+    transition:
+        transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2),
+        box-shadow 0.25s ease;
 }
 
-/* CARTRIDGE VARIANTS */
+/* FUCHSIA */
 
 .cartridge--fuchsia {
-    --cart-light: #E98AB7;
-    --cart-mid: #C9578D;
-    --cart-dark: #87365E;
-    --cart-border: #F2B0D0;
-    --cart-label: #F9DCEB;
+    --cart-light: #C95D91;
+    --cart-mid: #A63870;
+    --cart-dark: #70234C;
+    --cart-border: #E28AB4;
+    --cart-label: #FFE0EF;
 }
+
+/* GLACIER BLUE */
 
 .cartridge--glacier {
-    --cart-light: #A8DDE5;
-    --cart-mid: #68B6C8;
-    --cart-dark: #34788C;
-    --cart-border: #C4EDF0;
-    --cart-label: #DDF5F5;
+    --cart-light: #398FA8;
+    --cart-mid: #246D87;
+    --cart-dark: #16485E;
+    --cart-border: #70BBD0;
+    --cart-label: #D9F7FF;
 }
+
+/* SPICE */
 
 .cartridge--spice {
-    --cart-light: #E6A15E;
-    --cart-mid: #C8793D;
-    --cart-dark: #86482C;
-    --cart-border: #F0BD83;
-    --cart-label: #F6D6B4;
+    --cart-light: #D17B38;
+    --cart-mid: #A95729;
+    --cart-dark: #71371D;
+    --cart-border: #EBA45F;
+    --cart-label: #FFE4C4;
 }
 
+/* PLATINUM - DARK GRAPHITE */
+
 .cartridge--platinum {
-    --cart-light: #D7D8D3;
-    --cart-mid: #A9AAA5;
-    --cart-dark: #777971;
-    --cart-border: #E8E9E2;
-    --cart-label: #E8E8E1;
+    --cart-light: #777B80;
+    --cart-mid: #51555A;
+    --cart-dark: #303338;
+    --cart-border: #A0A5AA;
+    --cart-label: #F0F0F0;
+}
+
+/* COBALT */
+
+.cartridge--cobalt {
+    --cart-light: #426FD0;
+    --cart-mid: #304FA5;
+    --cart-dark: #202F6D;
+    --cart-border: #7798ED;
+    --cart-label: #E0E9FF;
+}
+
+/* EMERALD */
+
+.cartridge--emerald {
+    --cart-light: #399C70;
+    --cart-mid: #26744F;
+    --cart-dark: #174A35;
+    --cart-border: #75C99B;
+    --cart-label: #D9FFE9;
+}
+
+/* CRIMSON */
+
+.cartridge--crimson {
+    --cart-light: #C94F55;
+    --cart-mid: #9B303B;
+    --cart-dark: #651D2A;
+    --cart-border: #E77C80;
+    --cart-label: #FFE0E0;
+}
+
+/* AMBER */
+
+.cartridge--amber {
+    --cart-light: #C69A32;
+    --cart-mid: #967020;
+    --cart-dark: #604716;
+    --cart-border: #E5C05A;
+    --cart-label: #FFF2C9;
+}
+
+/* TEAL */
+
+.cartridge--teal {
+    --cart-light: #299B9B;
+    --cart-mid: #207575;
+    --cart-dark: #154C55;
+    --cart-border: #69C9C1;
+    --cart-label: #D8FFFF;
+}
+
+/* VIOLET */
+
+.cartridge--violet {
+    --cart-light: #945CC4;
+    --cart-mid: #70419C;
+    --cart-dark: #482967;
+    --cart-border: #B88AE0;
+    --cart-label: #F0DFFF;
 }
 
 /* CARTRIDGE LABEL */
@@ -93,11 +182,13 @@
     align-items: center;
     justify-content: center;
     height: 32px;
+
     font-family: monospace;
     font-size: 18px;
     font-weight: 900;
     letter-spacing: 2px;
     color: var(--cart-label);
+
     text-shadow:
         0 1px 0 rgba(255,255,255,0.25),
         0 -1px 0 rgba(0,0,0,0.2);
@@ -110,9 +201,11 @@
     aspect-ratio: 630 / 500;
     overflow: hidden;
     padding: 5px;
+
     background: var(--cart-dark);
     border: 2px solid var(--cart-border);
     border-radius: 8px;
+
     box-shadow:
         inset 0 2px 5px rgba(0,0,0,0.3),
         0 1px 0 rgba(255,255,255,0.3);
@@ -133,23 +226,32 @@
     width: 65px;
     height: 9px;
     margin: 10px auto 0;
+
     content: "";
     background: var(--cart-dark);
     border-radius: 0 0 12px 12px;
+
     box-shadow:
         inset 0 2px 3px rgba(0,0,0,0.3),
         0 1px 0 rgba(255,255,255,0.2);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .project-library {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 280px));
+        gap: 44px;
+        padding: 52px 32px 60px;
+    }
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
     .project-library {
-        padding: 24px;
-    }
-
-    .cartridge {
-        width: 100%;
-        max-width: 340px;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 280px));
+        gap: 32px;
+        padding: 44px 24px 50px;
     }
 }

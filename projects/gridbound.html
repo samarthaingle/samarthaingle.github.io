@@ -11,113 +11,89 @@
     <link rel="stylesheet" href="../css/header.css">
     <link rel="stylesheet" href="../css/project.css">
 
-    <script src="../js/theme.js" defer></script>
     <script src="../js/components.js" defer></script>
     <script src="../js/gallery.js" defer></script>
 </head>
-<body>
+<body class="project-page-body">
 
     <div id="site-header" data-component="../components/header.html"></div>
 
     <main class="project-page">
 
-        <section class="project-layout">
+        <section class="project-information">
 
-            <section class="intro-panel">
+            <img
+                class="project-banner"
+                src="../media/projects/gridbound/banner.webp"
+                alt="Gridbound"
+            >
 
-                <div class="project-heading">
-                    <img
-                        class="game-icon"
-                        src="../media/projects/gridbound/icon.webp"
-                        alt="Gridbound game icon"
-                    >
-                    <h1>GRIDBOUND</h1>
+            <div class="project-trailer">
+                <div class="trailer-placeholder">
+                    TRAILER COMING SOON
+                </div>
+            </div>
+
+            <section class="project-details">
+
+                <div class="detail-item">
+                    <span class="detail-label">ENGINE</span>
+                    <span class="detail-value">LÖVE2D</span>
                 </div>
 
-                <div class="description-panel">
-
-                    <h2>Build your empire, one tile at a time.</h2>
-
-                    <p>
-                        Gridbound is a strategic tile-placement roguelite
-                        where every placement matters. As a governor tasked
-                        with expanding an empire, you must build efficient
-                        settlements, exploit terrain, and meet increasingly
-                        demanding objectives before your turns run out.
-                    </p>
-
-                    <p class="project-tagline">
-                        PLAN CAREFULLY. BUILD EFFICIENTLY. ADAPT TO THE LAND.
-                    </p>
-
+                <div class="detail-item">
+                    <span class="detail-label">STARTED</span>
+                    <span class="detail-value">13 JULY 2025</span>
                 </div>
 
-                <div class="game-links">
-
-                    <a
-                        class="diamond-link diamond-link--prototype"
-                        href="https://tossed-salads.itch.io/gridbound-prototype"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>PROTOTYPE</span>
-                    </a>
-
-                    <a
-                        class="diamond-link diamond-link--demo"
-                        href="https://tossed-salads.itch.io/gridbound"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>DEMO</span>
-                    </a>
-
-                    <div class="diamond-link diamond-link--steam">
-                        <span>STEAM</span>
-                        <small>COMING SOON</small>
-                    </div>
-
+                <div class="detail-item">
+                    <span class="detail-label">ROLE</span>
+                    <span class="detail-value">GAME DESIGNER / DEVELOPER</span>
                 </div>
 
             </section>
 
-            <section class="screenshot-gallery" aria-label="Gridbound screenshots">
+        </section>
 
-                <div class="gallery-image">
-                    <img
-                        id="gallery-image"
-                        src="../media/projects/gridbound/screenshots/screenshot-01.webp"
-                        alt="Gridbound gameplay screenshot 1"
-                    >
-                </div>
+        <section class="project-gallery-section">
 
-                <div class="gallery-footer">
+            <div class="project-gallery">
+                <img
+                    id="gallery-image"
+                    src="../media/projects/gridbound/screenshots/screenshot-01.webp"
+                    alt="Gridbound screenshot 1"
+                >
+            </div>
 
-                    <div class="gallery-controls">
+            <div class="gallery-navigation">
 
-                        <button
-                            class="gallery-arrow gallery-arrow--previous"
-                            type="button"
-                            aria-label="Previous screenshot"
-                        >
-                            &#10094;
-                        </button>
+                <div class="gallery-counter" id="gallery-counter">1/5</div>
 
-                        <span id="gallery-counter">01 / 05</span>
+                <div class="gallery-controls">
 
-                        <button
-                            class="gallery-arrow gallery-arrow--next"
-                            type="button"
-                            aria-label="Next screenshot"
-                        >
-                            &#10095;
-                        </button>
+                    <button class="gallery-button" id="gallery-previous"
+                        type="button" aria-label="Previous screenshot">
+                        <svg viewBox="0 0 64 48" aria-hidden="true">
+                            <path d="M0 24 L24 0 V21.5 H64 V26.5 H24 V48 Z"/>
+                        </svg>
+                    </button>
 
-                    </div>
+                    <button class="gallery-button" id="gallery-next"
+                        type="button" aria-label="Next screenshot">
+                        <svg viewBox="0 0 64 48" aria-hidden="true">
+                            <path d="M64 24 L40 0 V21.5 H0 V26.5 H40 V48 Z"/>
+                        </svg>
+                    </button>
 
                 </div>
 
-            </section>
+            </div>
+
+            <div class="gallery-description" id="gallery-description">
+                Gridbound is a game about Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua.
+            </div>
 
         </section>
 
