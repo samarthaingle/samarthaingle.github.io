@@ -1,5 +1,17 @@
 /* DARK THEME - DEFAULT */
 
+@property --checker-light {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #55528F;
+}
+
+@property --checker-dark {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #373563;
+}
+
 body {
     --page-bg: #181818;
     --page-text: #E0DFD2;
@@ -26,15 +38,60 @@ body {
     --role-text: #41423B;
 
     min-height: 100vh;
-    background-color: var(--page-bg);
+    background-color: var(--checker-dark);
     background-image: repeating-conic-gradient(
-        #292A27 0% 25%,
-        transparent 0% 50%
+        var(--checker-light) 0% 25%,
+        var(--checker-dark) 0% 50%
     );
     background-size: 120px 120px;
     background-position: 0 0;
-    animation: checkerboard-scroll 30s linear infinite;
+    animation:
+        checkerboard-colors 100s linear infinite,
+        checkerboard-scroll 60s linear infinite;
     color: var(--page-text);
+}
+
+@keyframes checkerboard-colors {
+    0%, 10% {
+        --checker-light: #7775B6;
+        --checker-dark: #373563;
+    }
+    10%, 20% {
+        --checker-light: #C95D91;
+        --checker-dark: #70234C;
+    }
+    20%, 30% {
+        --checker-light: #398FA8;
+        --checker-dark: #16485E;
+    }
+    30%, 40% {
+        --checker-light: #D17B38;
+        --checker-dark: #71371D;
+    }
+    40%, 50% {
+        --checker-light: #426FD0;
+        --checker-dark: #202F6D;
+    }
+    50%, 60% {
+        --checker-light: #399C70;
+        --checker-dark: #174A35;
+    }
+    60%, 70% {
+        --checker-light: #C94F55;
+        --checker-dark: #651D2A;
+    }
+    70%, 80% {
+        --checker-light: #C69A32;
+        --checker-dark: #604716;
+    }
+    80%, 90% {
+        --checker-light: #299B9B;
+        --checker-dark: #154C55;
+    }
+    90%, 100% {
+        --checker-light: #945CC4;
+        --checker-dark: #482967;
+    }
 }
 
 @keyframes checkerboard-scroll {
