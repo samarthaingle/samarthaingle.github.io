@@ -54,11 +54,16 @@ if (projectLibrary) {
 
             cartridge.style.setProperty("--tilt-x", `${((x - 0.5) * 18).toFixed(2)}deg`);
             cartridge.style.setProperty("--tilt-y", `${((0.5 - y) * 18).toFixed(2)}deg`);
+
+            cartridge.style.setProperty("--shadow-x", `${((0.5 - x) * 18).toFixed(1)}px`);
+            cartridge.style.setProperty("--shadow-y", `${((y - 0.5) * 14).toFixed(1)}px`);
         });
 
         cartridge.addEventListener("mouseleave", () => {
             cartridge.style.setProperty("--tilt-x", "0deg");
             cartridge.style.setProperty("--tilt-y", "0deg");
+            cartridge.style.setProperty("--shadow-x", "0px");
+            cartridge.style.setProperty("--shadow-y", "0px");
             randomizeCartridge(cartridge);
             cartridge.classList.remove("is-hovered");
         });
