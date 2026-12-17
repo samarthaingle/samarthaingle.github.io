@@ -1,12 +1,18 @@
 
-/* PROJECT PAGE */
+/* PROJECT CONTENT */
+
+.project-content {
+    width: 100%;
+    color: var(--page-text);
+}
+
+/* MAIN PROJECT LAYOUT */
 
 .project-page {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     width: 100%;
-    padding: 36px 40px 70px;
-    color: var(--page-text);
+    padding: 36px 40px 35px;
 }
 
 /* LEFT COLUMN */
@@ -28,14 +34,15 @@
 /* TRAILER */
 
 .project-trailer {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    margin-bottom: 28px;
-    background: #080808;
-
     display: flex;
     align-items: center;
     justify-content: center;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 28px;
+
+    background: #080808;
 }
 
 .trailer-placeholder {
@@ -112,8 +119,8 @@
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    min-height: 46px;
-    margin-top: 14px;
+    min-height: 48px;
+    margin-top: 4px;
 }
 
 /* COUNTER */
@@ -122,17 +129,17 @@
     display: flex;
     align-items: center;
 
+    height: 48px;
     margin: 0;
-    height: 46px;
 
     font-family: Arial, Helvetica, sans-serif;
     font-size: 42px;
     font-weight: 900;
     line-height: 1;
-    letter-spacing: 4px;
+    letter-spacing: 6px;
+
     color: var(--page-text);
 }
-
 
 /* GALLERY CONTROLS */
 
@@ -180,6 +187,58 @@
     font-size: 16px;
     line-height: 1.7;
     color: #B0B0A7;
+}
+
+/* PROCESS BUTTON */
+
+.process-toggle-wrap {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0 24px 20px;
+}
+
+.process-button {
+    min-width: 180px;
+    padding: 16px 32px;
+
+    background: #E0DFD2;
+    border: none;
+    border-radius: 0;
+
+    color: #181818;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease;
+}
+
+.process-button:hover {
+    background: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.process-button:active {
+    transform: translateY(0);
+}
+
+/* PROCESS SECTION */
+
+.process-section {
+    width: 100%;
+    min-height: 400px;
+    padding: 60px 40px;
+    border-top: 1px solid #444;
+    scroll-margin-top: 90px;
+}
+
+.process-section[hidden] {
+    display: none;
 }
 
 /* MOBILE LANDSCAPE */
@@ -240,7 +299,7 @@
 
     .gallery-button {
         width: 44px;
-        height: 40px;
+        height: 44px;
     }
 
     .gallery-description {
@@ -249,5 +308,9 @@
 
     .detail-value {
         font-size: 13px;
+    }
+
+    .process-section {
+        padding: 40px 20px;
     }
 }

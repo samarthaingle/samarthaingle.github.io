@@ -5,6 +5,10 @@ const galleryDescription = document.querySelector("#gallery-description");
 const previousButton = document.querySelector("#gallery-previous");
 const nextButton = document.querySelector("#gallery-next");
 
+const processToggle = document.querySelector("#process-toggle");
+const processSection = document.querySelector("#process-section");
+const projectPage = document.querySelector(".project-page");
+
 const gallerySlides = [
     {
         image: "../media/projects/gridbound/screenshots/screenshot-01.webp",
@@ -27,6 +31,8 @@ const gallerySlides = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec quam felis, ultricies nec, pellentesque eu, pretium quis."
     }
 ];
+
+/* GALLERY */
 
 if (
     galleryImage &&
@@ -74,4 +80,30 @@ if (
     });
 
     startAutoPlay();
+}
+
+/* PROCESS SECTION */
+
+if (processToggle && processSection && projectPage) {
+    processToggle.addEventListener("click", () => {
+        const isOpen = processToggle.getAttribute("aria-expanded") === "true";
+
+        if (isOpen) {
+            processToggle.setAttribute("aria-expanded", "false");
+            processSection.hidden = true;
+            return;
+        }
+
+        processSection.hidden = false;
+        processSection.style.minHeight = `${projectPage.offsetHeight}px`;
+
+        processToggle.setAttribute("aria-expanded", "true");
+
+        requestAnimationFrame(() => {
+            processSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        });
+    });
 }

@@ -18,82 +18,118 @@
 
     <div id="site-header" data-component="../components/header.html"></div>
 
-    <main class="project-page">
+    <main class="project-content">
 
-        <section class="project-information">
+        <div class="project-page">
 
-            <img
-                class="project-banner"
-                src="../media/projects/gridbound/banner.webp"
-                alt="Gridbound"
-            >
+            <!-- LEFT COLUMN -->
 
-            <div class="project-trailer">
-                <div class="trailer-placeholder">
-                    TRAILER COMING SOON
-                </div>
-            </div>
+            <section class="project-information">
 
-            <section class="project-details">
+                <img
+                    class="project-banner"
+                    src="../media/projects/gridbound/banner.webp"
+                    alt="Gridbound"
+                >
 
-                <div class="detail-item">
-                    <span class="detail-label">ENGINE</span>
-                    <span class="detail-value">LÖVE2D</span>
+                <div class="project-trailer">
+                    <div class="trailer-placeholder">
+                        TRAILER COMING SOON
+                    </div>
                 </div>
 
-                <div class="detail-item">
-                    <span class="detail-label">STARTED</span>
-                    <span class="detail-value">13 JULY 2025</span>
+                <section class="project-details">
+
+                    <div class="detail-item">
+                        <span class="detail-label">ENGINE</span>
+                        <span class="detail-value">LÖVE2D</span>
+                    </div>
+
+                    <div class="detail-item">
+                        <span class="detail-label">STARTED</span>
+                        <span class="detail-value">13 JULY 2025</span>
+                    </div>
+
+                    <div class="detail-item">
+                        <span class="detail-label">ROLE</span>
+                        <span class="detail-value">GAME DESIGNER / DEVELOPER</span>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- RIGHT COLUMN -->
+
+            <section class="project-gallery-section">
+
+                <div class="project-gallery">
+                    <img
+                        id="gallery-image"
+                        src="../media/projects/gridbound/screenshots/screenshot-01.webp"
+                        alt="Gridbound screenshot 1"
+                    >
                 </div>
 
-                <div class="detail-item">
-                    <span class="detail-label">ROLE</span>
-                    <span class="detail-value">GAME DESIGNER / DEVELOPER</span>
+                <div class="gallery-navigation">
+
+                    <div class="gallery-counter" id="gallery-counter">1/5</div>
+
+                    <div class="gallery-controls">
+
+                        <button
+                            class="gallery-button"
+                            id="gallery-previous"
+                            type="button"
+                            aria-label="Previous screenshot"
+                        >
+                            <svg viewBox="0 0 64 48" aria-hidden="true">
+                                <path d="M0 24 L24 0 V21.5 H64 V26.5 H24 V48 Z"/>
+                            </svg>
+                        </button>
+
+                        <button
+                            class="gallery-button"
+                            id="gallery-next"
+                            type="button"
+                            aria-label="Next screenshot"
+                        >
+                            <svg viewBox="0 0 64 48" aria-hidden="true">
+                                <path d="M64 24 L40 0 V21.5 H0 V26.5 H40 V48 Z"/>
+                            </svg>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="gallery-description" id="gallery-description">
+                    Gridbound is a game about Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua.
                 </div>
 
             </section>
 
-        </section>
+        </div>
 
-        <section class="project-gallery-section">
+        <!-- PROCESS BUTTON -->
 
-            <div class="project-gallery">
-                <img
-                    id="gallery-image"
-                    src="../media/projects/gridbound/screenshots/screenshot-01.webp"
-                    alt="Gridbound screenshot 1"
-                >
-            </div>
+        <div class="process-toggle-wrap">
+            <button
+                class="process-button"
+                id="process-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-section"
+            >
+                PROCESS
+            </button>
+        </div>
 
-            <div class="gallery-navigation">
+        <!-- PROCESS SECTION -->
 
-                <div class="gallery-counter" id="gallery-counter">1/5</div>
-
-                <div class="gallery-controls">
-
-                    <button class="gallery-button" id="gallery-previous"
-                        type="button" aria-label="Previous screenshot">
-                        <svg viewBox="0 0 64 48" aria-hidden="true">
-                            <path d="M0 24 L24 0 V21.5 H64 V26.5 H24 V48 Z"/>
-                        </svg>
-                    </button>
-
-                    <button class="gallery-button" id="gallery-next"
-                        type="button" aria-label="Next screenshot">
-                        <svg viewBox="0 0 64 48" aria-hidden="true">
-                            <path d="M64 24 L40 0 V21.5 H0 V26.5 H40 V48 Z"/>
-                        </svg>
-                    </button>
-
-                </div>
-
-            </div>
-
-            <div class="gallery-description" id="gallery-description">
-                Gridbound is a game about Lorem ipsum dolor sit amet,
-                consectetur adipiscing elit. Sed do eiusmod tempor
-                incididunt ut labore et dolore magna aliqua.
-            </div>
+        <section class="process-section" id="process-section" hidden>
 
         </section>
 
