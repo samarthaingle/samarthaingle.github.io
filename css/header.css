@@ -19,12 +19,14 @@
     min-height: 76px;
     padding: 12px 24px;
 
-    background: linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0.11) 0%,
-        rgba(255, 255, 255, 0.035) 18%,
-        rgba(28, 28, 28, 0.58) 100%
-    );
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.09) 0%,
+            rgba(255, 255, 255, 0.025) 18%,
+            rgba(12, 12, 15, 0.28) 100%
+        ),
+        rgba(20, 18, 23, 0.82);
     border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 
     box-shadow:
@@ -87,7 +89,8 @@
     letter-spacing: 3px;
     line-height: 1;
 
-    color: #99998F;
+    color: #D0CFC5;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 /* PROJECT FILTERS */
@@ -110,7 +113,8 @@
     background: none;
     border: none;
 
-    color: #85857D;
+    color: #D0CFC5;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px;
     font-weight: 800;
