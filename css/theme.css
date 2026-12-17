@@ -3,13 +3,13 @@
 @property --checker-light {
     syntax: "<color>";
     inherits: false;
-    initial-value: #55528F;
+    initial-value: #29263A;
 }
 
 @property --checker-dark {
     syntax: "<color>";
     inherits: false;
-    initial-value: #373563;
+    initial-value: #242231;
 }
 
 body {
@@ -53,44 +53,44 @@ body {
 
 @keyframes checkerboard-colors {
     0%, 10% {
-        --checker-light: #7775B6;
-        --checker-dark: #373563;
+        --checker-light: #29263A;
+        --checker-dark: #242231;
     }
     10%, 20% {
-        --checker-light: #C95D91;
-        --checker-dark: #70234C;
+        --checker-light: #392633;
+        --checker-dark: #30212B;
     }
     20%, 30% {
-        --checker-light: #398FA8;
-        --checker-dark: #16485E;
+        --checker-light: #25343A;
+        --checker-dark: #202D33;
     }
     30%, 40% {
-        --checker-light: #D17B38;
-        --checker-dark: #71371D;
+        --checker-light: #3A2D25;
+        --checker-dark: #30261F;
     }
     40%, 50% {
-        --checker-light: #426FD0;
-        --checker-dark: #202F6D;
+        --checker-light: #28334A;
+        --checker-dark: #222B3D;
     }
     50%, 60% {
-        --checker-light: #399C70;
-        --checker-dark: #174A35;
+        --checker-light: #26372F;
+        --checker-dark: #202F29;
     }
     60%, 70% {
-        --checker-light: #C94F55;
-        --checker-dark: #651D2A;
+        --checker-light: #3A282B;
+        --checker-dark: #302225;
     }
     70%, 80% {
-        --checker-light: #C69A32;
-        --checker-dark: #604716;
+        --checker-light: #393323;
+        --checker-dark: #302B1F;
     }
     80%, 90% {
-        --checker-light: #299B9B;
-        --checker-dark: #154C55;
+        --checker-light: #243737;
+        --checker-dark: #202E2E;
     }
     90%, 100% {
-        --checker-light: #945CC4;
-        --checker-dark: #482967;
+        --checker-light: #33283D;
+        --checker-dark: #2B2234;
     }
 }
 
