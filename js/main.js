@@ -47,7 +47,22 @@ if (projectLibrary) {
             cartridge.classList.add("is-hovered");
         });
 
+        cartridge.addEventListener("mousemove", event => {
+            const bounds = cartridge.getBoundingClientRect();
+            const x = (event.clientX - bounds.left) / bounds.width;
+            const y = (event.clientY - bounds.top) / bounds.height;
+
+            cartridge.style.setProperty("--tilt-x", `${((x - 0.5) * 18).toFixed(2)}deg`);
+            cartridge.style.setProperty("--tilt-y", `${((0.5 - y) * 18).toFixed(2)}deg`);
+            cartridge.style.setProperty("--glare-x", `${(x * 100).toFixed(1)}%`);
+            cartridge.style.setProperty("--glare-y", `${(y * 100).toFixed(1)}%`);
+        });
+
         cartridge.addEventListener("mouseleave", () => {
+            cartridge.style.setProperty("--tilt-x", "0deg");
+            cartridge.style.setProperty("--tilt-y", "0deg");
+            cartridge.style.setProperty("--glare-x", "50%");
+            cartridge.style.setProperty("--glare-y", "50%");
             randomizeCartridge(cartridge);
             cartridge.classList.remove("is-hovered");
         });
