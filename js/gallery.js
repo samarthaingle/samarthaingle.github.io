@@ -109,14 +109,28 @@ if (processToggle && processSection && projectPage) {
     });
 
     const processSteps = processSection.querySelectorAll(".process-step");
+    const processContent = document.querySelector("#process-content");
+
+    function updateProcessContent(selectedStep) {
+        processSteps.forEach(item => {
+            const selected = item === selectedStep;
+            item.classList.toggle("is-selected", selected);
+            item.setAttribute("aria-pressed", String(selected));
+        });
+
+        if (processContent) {
+            processContent.hidden = selectedStep.dataset.step !== "idea";
+        }
+    }
 
     processSteps.forEach(step => {
         step.addEventListener("click", () => {
-            processSteps.forEach(item => {
-                const selected = item === step;
-                item.classList.toggle("is-selected", selected);
-                item.setAttribute("aria-pressed", String(selected));
-            });
+            updateProcessContent(step);
         });
     });
+
+    const initiallySelected = processSection.querySelector(".process-step.is-selected");
+    if (initiallySelected) {
+        updateProcessContent(initiallySelected);
+    }
 }
