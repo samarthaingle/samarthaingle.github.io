@@ -95,45 +95,65 @@
 
 /* BACKGROUND COLOUR BUTTON */
 
+/* BACKGROUND COLOUR BUTTON */
+
 .background-button {
+    position: relative;
     flex: 0 0 auto;
-    width: 24px;
-    height: 24px;
+    width: 26px;
+    height: 26px;
     margin-left: auto;
     padding: 0;
-    border: 1px solid rgba(255, 255, 255, 0.95);
+    border: 1px solid #AFAFAF;
     border-radius: 50%;
-    background: linear-gradient(145deg, #FFFFFF 0%, #F0F0F0 48%, #CFCFCF 100%);
+    background:
+        radial-gradient(circle at 34% 24%, #FFFFFF 0 10%, #F7F7F7 28%, #E4E4E4 68%, #C5C5C5 100%);
     box-shadow:
-        0 3px 0 #888888,
-        0 4px 8px rgba(0, 0, 0, 0.3),
-        inset 0 2px 3px rgba(255, 255, 255, 1),
-        inset 0 -2px 3px rgba(0, 0, 0, 0.12);
+        0 4px 0 #777777,
+        0 5px 8px rgba(0, 0, 0, 0.38),
+        inset 0 2px 2px rgba(255, 255, 255, 1),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.16);
     cursor: pointer;
-    transition: transform 0.16s cubic-bezier(0.2, 1.8, 0.4, 1), box-shadow 0.16s ease;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.background-button::after {
+    position: absolute;
+    inset: 3px;
+    content: "";
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.7);
+    pointer-events: none;
 }
 
 .background-button:hover {
-    transform: translateY(-2px) scale(1.08);
-    box-shadow: 0 5px 0 #888888, 0 7px 12px rgba(0, 0, 0, 0.32),
-        inset 0 2px 3px rgba(255, 255, 255, 1), inset 0 -2px 3px rgba(0, 0, 0, 0.12);
+    transform: translateY(-1px);
+    box-shadow:
+        0 5px 0 #777777,
+        0 7px 10px rgba(0, 0, 0, 0.4),
+        inset 0 2px 2px rgba(255, 255, 255, 1),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.16);
 }
 
 .background-button:active,
 .background-button.is-pressed {
-    transform: translateY(3px) scale(0.88);
-    box-shadow: 0 0 0 #888888, 0 1px 3px rgba(0, 0, 0, 0.3),
-        inset 0 2px 4px rgba(0, 0, 0, 0.18), inset 0 -1px 2px rgba(255, 255, 255, 0.7);
+    transform: translateY(3px) scale(0.97);
+    box-shadow:
+        0 1px 0 #777777,
+        0 2px 3px rgba(0, 0, 0, 0.35),
+        inset 0 2px 4px rgba(0, 0, 0, 0.2),
+        inset 0 -1px 2px rgba(255, 255, 255, 0.65);
 }
 
 .background-button.is-pressed {
-    animation: button-pop 0.38s cubic-bezier(0.2, 1.8, 0.4, 1);
+    animation: button-pop 0.34s cubic-bezier(0.2, 1.5, 0.4, 1);
 }
 
 @keyframes button-pop {
-    0% { transform: translateY(3px) scale(0.88); }
-    45% { transform: translateY(-3px) scale(1.16); }
-    72% { transform: translateY(1px) scale(0.96); }
+    0% { transform: translateY(3px) scale(0.97); }
+    42% { transform: translateY(-2px) scale(1.06); }
+    72% { transform: translateY(1px) scale(0.99); }
     100% { transform: translateY(0) scale(1); }
 }
 
@@ -289,8 +309,8 @@ a.project-link:hover {
     }
 
     .background-button {
-        width: 22px;
-        height: 22px;
+        width: 24px;
+        height: 24px;
     }
 
     .project-link {
