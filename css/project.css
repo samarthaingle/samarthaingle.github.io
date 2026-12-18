@@ -357,6 +357,41 @@
     outline-offset: 4px;
 }
 
+/* PROCESS CONTENT */
+
+.process-content {
+    width: 100%;
+    margin-top: 38px;
+}
+
+.process-content[hidden] {
+    display: none;
+}
+
+.process-content-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: start;
+    gap: 36px;
+}
+
+.process-content-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.process-content-text {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #B0B0A7;
+}
+
+.process-content-text p {
+    margin: 0 0 20px;
+}
+
 /* MOBILE LANDSCAPE */
 
 @media (max-width: 900px) and (orientation: landscape) {
@@ -436,6 +471,15 @@
 
     .process-timeline-list {
         min-width: 760px;
+    }
+
+    .process-content-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .process-content-text {
+        font-size: 15px;
     }
 
     .process-step {
