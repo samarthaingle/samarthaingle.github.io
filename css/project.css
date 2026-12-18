@@ -68,7 +68,7 @@
 
 .detail-label {
     font-family: monospace;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 2px;
     color: #888;
@@ -76,7 +76,7 @@
 
 .detail-value {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 700;
     color: var(--page-text);
 }
@@ -183,7 +183,7 @@
     margin-top: 14px;
 
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.7;
     color: #B0B0A7;
 }
@@ -199,31 +199,44 @@
 
 .process-button {
     min-width: 180px;
-    padding: 16px 32px;
+    min-height: 48px;
+    padding: 10px 24px;
 
-    background: #E0DFD2;
-    border: none;
-    border-radius: 0;
+    background: #292A27;
+    border: 1px solid #55574F;
+    border-radius: 2px;
+    box-shadow:
+        0 4px 0 #151614,
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
 
-    color: #181818;
+    color: #E0DFD2;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 900;
     letter-spacing: 3px;
 
     cursor: pointer;
     transition:
-        background 0.15s ease,
-        transform 0.15s ease;
+        background 0.16s ease,
+        border-color 0.16s ease,
+        transform 0.16s ease,
+        box-shadow 0.16s ease;
 }
 
 .process-button:hover {
-    background: #FFFFFF;
+    background: #353731;
+    border-color: #85857B;
     transform: translateY(-2px);
+    box-shadow:
+        0 6px 0 #151614,
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .process-button:active {
-    transform: translateY(0);
+    transform: translateY(2px);
+    box-shadow:
+        0 1px 0 #151614,
+        inset 0 2px 3px rgba(0, 0, 0, 0.18);
 }
 
 /* PROCESS SECTION */
@@ -289,8 +302,8 @@
     min-height: 44px;
     padding: 10px 18px;
 
-    background: #292A27;
-    border: 1px solid #55574F;
+    background: #20211F;
+    border: 1px solid #41433D;
     border-radius: 2px;
     box-shadow:
         0 3px 0 #151614,
@@ -406,11 +419,15 @@
     }
 
     .gallery-description {
-        font-size: 14px;
+        font-size: 15px;
+    }
+
+    .detail-label {
+        font-size: 12px;
     }
 
     .detail-value {
-        font-size: 13px;
+        font-size: 15px;
     }
 
     .process-section {
