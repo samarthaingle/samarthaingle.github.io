@@ -1,4 +1,3 @@
-
 const galleryImage = document.querySelector("#gallery-image");
 const galleryCounter = document.querySelector("#gallery-counter");
 const galleryDescription = document.querySelector("#gallery-description");
@@ -8,6 +7,8 @@ const nextButton = document.querySelector("#gallery-next");
 const processToggle = document.querySelector("#process-toggle");
 const processSection = document.querySelector("#process-section");
 const projectPage = document.querySelector(".project-page");
+
+/* GALLERY DATA */
 
 const gallerySlides = [
     {
@@ -103,6 +104,18 @@ if (processToggle && processSection && projectPage) {
             processSection.scrollIntoView({
                 behavior: "smooth",
                 block: "start"
+            });
+        });
+    });
+
+    const processSteps = processSection.querySelectorAll(".process-step");
+
+    processSteps.forEach(step => {
+        step.addEventListener("click", () => {
+            processSteps.forEach(item => {
+                const selected = item === step;
+                item.classList.toggle("is-selected", selected);
+                item.setAttribute("aria-pressed", String(selected));
             });
         });
     });
