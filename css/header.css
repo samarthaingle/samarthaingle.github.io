@@ -93,6 +93,50 @@
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
+/* BACKGROUND COLOUR BUTTON */
+
+.background-button {
+    flex: 0 0 auto;
+    width: 24px;
+    height: 24px;
+    margin-left: auto;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #FFFFFF 0%, #F0F0F0 48%, #CFCFCF 100%);
+    box-shadow:
+        0 3px 0 #888888,
+        0 4px 8px rgba(0, 0, 0, 0.3),
+        inset 0 2px 3px rgba(255, 255, 255, 1),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    transition: transform 0.16s cubic-bezier(0.2, 1.8, 0.4, 1), box-shadow 0.16s ease;
+}
+
+.background-button:hover {
+    transform: translateY(-2px) scale(1.08);
+    box-shadow: 0 5px 0 #888888, 0 7px 12px rgba(0, 0, 0, 0.32),
+        inset 0 2px 3px rgba(255, 255, 255, 1), inset 0 -2px 3px rgba(0, 0, 0, 0.12);
+}
+
+.background-button:active,
+.background-button.is-pressed {
+    transform: translateY(3px) scale(0.88);
+    box-shadow: 0 0 0 #888888, 0 1px 3px rgba(0, 0, 0, 0.3),
+        inset 0 2px 4px rgba(0, 0, 0, 0.18), inset 0 -1px 2px rgba(255, 255, 255, 0.7);
+}
+
+.background-button.is-pressed {
+    animation: button-pop 0.38s cubic-bezier(0.2, 1.8, 0.4, 1);
+}
+
+@keyframes button-pop {
+    0% { transform: translateY(3px) scale(0.88); }
+    45% { transform: translateY(-3px) scale(1.16); }
+    72% { transform: translateY(1px) scale(0.96); }
+    100% { transform: translateY(0) scale(1); }
+}
+
 /* PROJECT FILTERS */
 
 .project-filters {
@@ -242,6 +286,11 @@ a.project-link:hover {
 
     .project-links {
         gap: 12px;
+    }
+
+    .background-button {
+        width: 22px;
+        height: 22px;
     }
 
     .project-link {
