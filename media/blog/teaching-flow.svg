@@ -1,12 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 500">
   <rect width="630" height="500" fill="#f4f3ed"/>
-  <rect x="22" y="22" width="586" height="456" fill="none" stroke="#22231f" stroke-width="3"/>
-  <text x="48" y="72" fill="#22231f" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">SAM INGLE / GAME DESIGN</text>
-  <path d="M48 96H582" stroke="#22231f" stroke-width="2"/>
-  <text x="48" y="190" fill="#22231f" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900">ON TEACHING</text>
-  <text x="48" y="250" fill="#22231f" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900">FLOW</text>
-  <text x="48" y="304" fill="#22231f" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">— AND LEARNING FROM</text>
-  <text x="48" y="342" fill="#22231f" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">MY STUDENT</text>
-  <path d="M48 382H582" stroke="#22231f" stroke-width="2"/>
-  <text x="48" y="426" fill="#55564f" font-family="monospace" font-size="16" letter-spacing="3">A CONVERSATION ABOUT GAME DESIGN</text>
+  <text x="315" y="215"
+        fill="#22231f"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48"
+        font-weight="900"
+        text-anchor="middle">ON TEACHING FLOW</text>
+  <text x="315" y="285"
+        fill="#22231f"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="34"
+        font-weight="700"
+        text-anchor="middle">— AND LEARNING FROM</text>
+  <text x="315" y="330"
+        fill="#22231f"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="34"
+        font-weight="700"
+        text-anchor="middle">MY STUDENT</text>
 </svg>
