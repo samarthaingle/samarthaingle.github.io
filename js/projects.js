@@ -8,6 +8,14 @@ const projects = [
         page: "projects/gridbound.html"
     },
     {
+        id: "teaching-flow",
+        title: "ON TEACHING FLOW",
+        category: "BLOG",
+        image: "media/blog/teaching-flow.svg",
+        page: "projects/teaching-flow.html",
+        style: "platinum"
+    },
+    {
         id: "dummy-01",
         title: "PROJECT 02",
         category: "GAME",
