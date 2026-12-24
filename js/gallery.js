@@ -12,23 +12,23 @@ const projectPage = document.querySelector(".project-page");
 
 const gallerySlides = [
     {
-        image: "../media/projects/gridbound/screenshots/screenshot-01.webp",
+        image: "media/screenshots/screenshot-01.webp",
         description: "Gridbound is a game about Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        image: "../media/projects/gridbound/screenshots/screenshot-02.webp",
+        image: "media/screenshots/screenshot-02.webp",
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam."
     },
     {
-        image: "../media/projects/gridbound/screenshots/screenshot-03.webp",
+        image: "media/screenshots/screenshot-03.webp",
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum."
     },
     {
-        image: "../media/projects/gridbound/screenshots/screenshot-04.webp",
+        image: "media/screenshots/screenshot-04.webp",
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc."
     },
     {
-        image: "../media/projects/gridbound/screenshots/screenshot-05.webp",
+        image: "media/screenshots/screenshot-05.webp",
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec quam felis, ultricies nec, pellentesque eu, pretium quis."
     }
 ];
