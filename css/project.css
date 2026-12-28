@@ -375,9 +375,10 @@
 
 .process-content-image {
     display: block;
-    width: 100%;
+    width: 70%;
     max-width: none;
     height: auto;
+    margin: 0 auto;
 }
 
 /* MOBILE LANDSCAPE */
