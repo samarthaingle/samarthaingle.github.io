@@ -278,6 +278,13 @@ a.project-link:hover {
     display: none;
 }
 
+/* BLOG PAGES HAVE NO CATEGORY FILTERS OR PROJECT LINKS */
+
+.blog-page-body .project-filters,
+.blog-page-body .project-links {
+    display: none;
+}
+
 /* MOBILE */
 
 @media (max-width: 600px) {
